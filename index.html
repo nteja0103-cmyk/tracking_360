@@ -1,0 +1,235 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRACKING 360</title>
+    <link rel="stylesheet" href="style.css">
+</head><body><header>
+    <div class="logo">TRACKING <span>360</span></div><nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#study">Study</a>
+    <a href="#cricket">Cricket</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+</header><section class="hero" id="home">
+    <h1>Welcome to TRACKING 360</h1>
+    <p>All Important Services in One Place</p>
+</section><!-- MAIN SERVICES --><section id="services">
+    <h2>MAIN SERVICES</h2><div class="grid">
+
+    <!-- TRAIN BOX -->
+    <div class="card">
+        <h3>🚆 Train Services</h3>
+
+        <input type="text" id="trainFrom" placeholder="From Station">
+
+        <input type="text" id="trainTo" placeholder="To Station">
+
+        <button onclick="searchTrainRoute()">Search Trains</button>
+
+        <a class="btn" href="https://enquiry.indianrail.gov.in/mntes/" target="_blank">Live Train Status</a>
+
+        <a class="btn" href="https://www.indianrail.gov.in/enquiry/PNR/PnrEnquiry.html" target="_blank">PNR Status</a>
+
+        <a class="btn" href="https://www.irctc.co.in/" target="_blank">Train Booking</a>
+    </div>
+
+    <!-- BUS BOX -->
+    <div class="card">
+        <h3>🚌 Bus Services</h3>
+
+        <input type="text" id="busFrom" placeholder="From City">
+
+        <input type="text" id="busTo" placeholder="To City">
+
+        <button onclick="searchBusRoute()">Search Buses</button>
+
+        <a class="btn" href="https://www.apsrtconline.in/" target="_blank">APSRTC</a>
+
+        <a class="btn" href="https://www.redbus.in/" target="_blank">Bus Booking</a>
+    </div>
+
+    <!-- CRICKET BOX -->
+    <div class="card" id="cricket">
+        <h3>🏏 Cricket Live</h3>
+
+        <p>Live Cricket Scores</p>
+
+        <a class="btn" href="https://www.espncricinfo.com/live-cricket-score" target="_blank">Live Scores</a>
+
+        <a class="btn" href="https://www.espncricinfo.com/team/india-6" target="_blank">India Matches</a>
+
+        <a class="btn" href="https://www.iplt20.com/" target="_blank">IPL Updates</a>
+
+        <a class="btn" href="https://www.espncricinfo.com/" target="_blank">International Cricket</a>
+    </div>
+
+</div>
+
+</section><!-- STUDY SECTION --><section id="study">
+    <h2>📚 STUDY</h2><div class="grid">
+
+    <div class="card">
+        <h3>📋 Results</h3>
+        <p>Check Examination Results</p>
+        <a class="btn" href="https://results.nic.in/" target="_blank">Check Results</a>
+    </div>
+
+    <div class="card">
+        <h3>🎓 Scholarships</h3>
+        <p>Find Scholarship Information</p>
+        <a class="btn" href="https://scholarships.gov.in/" target="_blank">Check Scholarships</a>
+    </div>
+
+    <div class="card">
+        <h3>📄 Hall Tickets</h3>
+        <p>Check and Download Hall Tickets</p>
+        <a class="btn" href="https://www.digilocker.gov.in/" target="_blank">Check Hall Tickets</a>
+    </div>
+
+</div>
+
+</section><!-- LICENCE --><section>
+    <h2>🚘 LICENCE SERVICES</h2><div class="grid">
+
+    <div class="card">
+        <h3>Driving Licence</h3>
+        <a class="btn" href="https://sarathi.parivahan.gov.in/" target="_blank">Open</a>
+    </div>
+
+    <div class="card">
+        <h3>Learner Licence</h3>
+        <a class="btn" href="https://sarathi.parivahan.gov.in/" target="_blank">Open</a>
+    </div>
+
+    <div class="card">
+        <h3>Licence Status</h3>
+        <a class="btn" href="https://parivahan.gov.in/" target="_blank">Check Status</a>
+    </div>
+
+    <div class="card">
+        <h3>Licence Renewal</h3>
+        <a class="btn" href="https://sarathi.parivahan.gov.in/" target="_blank">Renew</a>
+    </div>
+
+</div>
+
+</section><!-- VEHICLE --><section>
+    <h2>🚗 VEHICLE SERVICES</h2><div class="grid">
+
+    <div class="card">
+        <h3>RC Details</h3>
+        <a class="btn" href="https://parivahan.gov.in/" target="_blank">Check RC</a>
+    </div>
+
+    <div class="card">
+        <h3>Vehicle Registration</h3>
+        <a class="btn" href="https://parivahan.gov.in/" target="_blank">Open</a>
+    </div>
+
+    <div class="card">
+        <h3>Vehicle Fitness</h3>
+        <a class="btn" href="https://parivahan.gov.in/" target="_blank">Check</a>
+    </div>
+
+    <div class="card">
+        <h3>Vehicle Insurance</h3>
+        <a class="btn" href="https://parivahan.gov.in/" target="_blank">Check</a>
+    </div>
+
+</div>
+
+</section><!-- TRAFFIC --><section>
+    <h2>🚦 TRAFFIC SERVICES</h2><div class="grid">
+
+    <div class="card">
+        <h3>Check Challan</h3>
+        <a class="btn" href="https://echallan.parivahan.gov.in/" target="_blank">Check Challan</a>
+    </div>
+
+    <div class="card">
+        <h3>Pay Challan</h3>
+        <a class="btn" href="https://echallan.parivahan.gov.in/" target="_blank">Pay Challan</a>
+    </div>
+
+</div>
+
+</section><!-- JOBS --><section>
+    <h2>💼 JOBS & CAREERS</h2><div class="grid">
+
+    <div class="card">
+        <h3>Government Jobs</h3>
+        <a class="btn" href="https://www.ncs.gov.in/" target="_blank">Find Jobs</a>
+    </div>
+
+    <div class="card">
+        <h3>Railway Jobs</h3>
+        <a class="btn" href="https://www.rrbcdg.gov.in/" target="_blank">Find Jobs</a>
+    </div>
+
+    <div class="card">
+        <h3>Bank Jobs</h3>
+        <a class="btn" href="https://www.ibps.in/" target="_blank">Find Jobs</a>
+    </div>
+
+    <div class="card">
+        <h3>IT Jobs</h3>
+        <a class="btn" href="https://www.linkedin.com/jobs/" target="_blank">Find Jobs</a>
+    </div>
+
+    <div class="card">
+        <h3>Private Jobs</h3>
+        <a class="btn" href="https://www.naukri.com/" target="_blank">Find Jobs</a>
+    </div>
+
+</div>
+
+</section><!-- ABOUT --><section id="about">
+    <h2>ABOUT US</h2>
+    <p>
+        TRACKING 360 is a service platform designed to bring
+        important online services, education updates, jobs
+        and cricket information together in one place.
+    </p>
+</section><!-- CONTACT --><section id="contact">
+    <h2>CONTACT US</h2>
+    <p>Welcome to TRACKING 360</p>
+</section><footer>
+    <h3>TRACKING 360</h3>
+    <p>Developed by Teja ❤️</p>
+    <p>© 2026 TRACKING 360</p>
+</footer><script>
+function searchTrainRoute() {
+    const from = document.getElementById("trainFrom").value.trim();
+    const to = document.getElementById("trainTo").value.trim();
+
+    if (from === "" || to === "") {
+        alert("Please enter From and To stations");
+        return;
+    }
+
+    const url = "https://www.google.com/search?q=" +
+        encodeURIComponent("Trains from " + from + " to " + to);
+
+    window.open(url, "_blank");
+}
+
+function searchBusRoute() {
+    const from = document.getElementById("busFrom").value.trim();
+    const to = document.getElementById("busTo").value.trim();
+
+    if (from === "" || to === "") {
+        alert("Please enter From and To cities");
+        return;
+    }
+
+    const url = "https://www.google.com/search?q=" +
+        encodeURIComponent("Buses from " + from + " to " + to);
+
+    window.open(url, "_blank");
+}
+</script></body>
+</html>
